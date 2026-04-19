@@ -1,4 +1,4 @@
-package edu.its206;
+package com.naps;
 
 // Student class
 public class Student {

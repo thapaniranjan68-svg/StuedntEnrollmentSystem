@@ -1,5 +1,4 @@
-package edu.its206;
-
+package com.naps;
 public class MainProgram {
 
     public static void main(String[] args) {
